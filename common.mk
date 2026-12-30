@@ -13,7 +13,7 @@ $(call inherit-product-if-exists, vendor/xiaomi/sm8350-common/sm8350-common-vend
 DEVICE_PACKAGE_OVERLAYS += $(COMMON_PATH)/overlay
 
 # Shipping API level (adjust to match your HyperOS / vendor baseline)
-PRODUCT_SHIPPING_API_LEVEL := 31
+PRODUCT_SHIPPING_API_LEVEL := 30
 
 # Soong namespaces
 PRODUCT_SOONG_NAMESPACES += \
@@ -32,3 +32,6 @@ PRODUCT_PACKAGES += \
 # Inherit common LineageOS / QTI fragments when building inside AOSP
 $(call inherit-product-if-exists, hardware/qcom-caf/sm8350/display/config/display-product.mk)
 $(call inherit-product-if-exists, hardware/qcom-caf/sm8350/media/config/media-product.mk)
+
+$(call inherit-product, $(SRC_TARGET_DIR)/product/virtual_ab_ota/launch_with_vendor_ramdisk.mk)
+PRODUCT_USE_DYNAMIC_PARTITIONS := true
