@@ -10,3 +10,6 @@ TARGET_CPU_VARIANT := kryo385
 # Boot / VBMeta defaults (override per-device if needed)
 BOARD_BOOTIMG_HEADER_VERSION := 3
 BOARD_INCLUDE_DTB_IN_BOOTIMG := true
+
+# Platform
+TARGET_BOARD_PLATFORM := lahaina
