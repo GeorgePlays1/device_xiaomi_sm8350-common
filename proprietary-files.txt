@@ -1,0 +1,16 @@
+# Audio / Bluetooth (SM8350 / Lahaina)
+vendor/lib64/hw/audio.primary.lahaina.so
+vendor/lib64/hw/android.hardware.audio@6.0-impl.so
+vendor/lib64/hw/android.hardware.audio.effect@6.0-impl.so
+vendor/lib64/hw/vendor.qti.hardware.bluetooth_audio@2.1-impl.so
+
+# Graphics / Display (Adreno / QTI)
+vendor/lib64/hw/vulkan.adreno.so
+vendor/lib64/hw/gralloc.default.so
+vendor/lib64/hw/android.hardware.graphics.mapper@4.0-impl-qti-display.so
+
+# Security / Platform (QTI)
+vendor/lib64/hw/vendor.qti.hardware.qseecom@1.0-impl.so
+vendor/lib64/hw/vendor.qti.hardware.qteeconnector@1.0-impl.so
+vendor/lib64/hw/vendor.qti.hardware.capabilityconfigstore@1.0-impl.so
+vendor/lib64/hw/android.hardware.boot@1.0-impl-1.1-qti.so
