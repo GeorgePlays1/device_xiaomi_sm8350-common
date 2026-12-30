@@ -1,0 +1,16 @@
+# Xiaomi touch & sensor HALs
+/vendor/bin/hw/vendor\.xiaomi\.hw\.touchfeature@1\.0-service               u:object_r:hal_touchfeature_xiaomi_default_exec:s0
+/vendor/bin/hw/vendor\.xiaomi\.sensor\.communicate@1\.0-service             u:object_r:vendor_hal_sensorcommunicate_default_exec:s0
+/vendor/bin/touch_raw                                                       u:object_r:touchreport_exec:s0
+/vendor/bin/touch_report                                                    u:object_r:touchreport_exec:s0
+/vendor/bin/touch_delta                                                     u:object_r:touchreport_exec:s0
+
+# QTI display, lights & init scripts
+/vendor/bin/hw/vendor\.qti\.hardware\.display\.allocator@1\.0-service       u:object_r:hal_graphics_allocator_default_exec:s0
+/vendor/bin/hw/vendor\.qti\.hardware\.display\.allocator-service            u:object_r:hal_graphics_allocator_default_exec:s0
+/vendor/bin/hw/vendor\.qti\.hardware\.display\.composer@1\.0-service        u:object_r:hal_graphics_composer_default_exec:s0
+/vendor/bin/hw/vendor\.qti\.hardware\.display\.composer-service             u:object_r:hal_graphics_composer_default_exec:s0
+/vendor/bin/init\.qti\.display_boot\.sh                                     u:object_r:qti_display_boot_exec:s0
+/vendor/bin/hw/android\.hardware\.lights-service\.qti                       u:object_r:hal_light_default_exec:s0
+/vendor/bin/init\.qcom\.sh                                                  u:object_r:vendor_qti_init_shell_exec:s0
+/vendor/bin/init\.qcom\.early_boot\.sh                                        u:object_r:vendor_qti_init_shell_exec:s0
