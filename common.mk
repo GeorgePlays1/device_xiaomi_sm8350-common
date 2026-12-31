@@ -35,3 +35,4 @@ $(call inherit-product-if-exists, hardware/qcom-caf/sm8350/media/config/media-pr
 
 $(call inherit-product, $(SRC_TARGET_DIR)/product/virtual_ab_ota/launch_with_vendor_ramdisk.mk)
 PRODUCT_USE_DYNAMIC_PARTITIONS := true
+PRODUCT_ENABLE_UFFD_GC := false

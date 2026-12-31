@@ -31,7 +31,6 @@ TARGET_BOOTLOADER_BOARD_NAME := lahaina
 BOARD_KERNEL_BASE := 0x00000000
 BOARD_KERNEL_PAGESIZE := 4096
 BOARD_USES_RECOVERY_AS_BOOT := true
-TARGET_NO_KERNEL_OVERRIDE := true
 
 # Partitions & Dynamic Partitions (A/B + VABC-ready baseline)
 BOARD_FLASH_BLOCK_SIZE := 131072
@@ -90,3 +89,18 @@ BOARD_AVB_VBMETA_SYSTEM_ROLLBACK_INDEX_LOCATION := 1
 
 # Vendor blobs
 -include vendor/xiaomi/sm8350-common/BoardConfigVendor.mk
+
+# Kernel
+TARGET_KERNEL_SOURCE := kernel/xiaomi/sm8350
+TARGET_KERNEL_CONFIG := vendor/lahaina-qgki_defconfig vendor/debugfs.config vendor/xiaomi_QGKI.config
+TARGET_KERNEL_ADDITIONAL_FLAGS := TARGET_PRODUCT=$(PRODUCT_DEVICE)
+TARGET_KERNEL_NO_GCC := true
+BOARD_KERNEL_IMAGE_NAME := Image
+BOARD_KERNEL_SEPARATED_DTBO := true
+BOARD_INCLUDE_DTB_IN_BOOTIMG := true
+BOARD_KERNEL_CMDLINE += androidboot.console=ttyMSM0 androidboot.hardware=qcom
+BOARD_KERNEL_CMDLINE += androidboot.memcg=1 androidboot.usbcontroller=a600000.dwc3
+BOARD_KERNEL_CMDLINE += cgroup.memory=nokmem,nosocket console=ttyMSM0,115200n8
+BOARD_KERNEL_CMDLINE += loop.max_part=7 msm_rtb.filter=0x237 service_locator.enable=1
+BOARD_KERNEL_CMDLINE += swiotlb=0 pcie_ports=compat
+BOARD_KERNEL_CMDLINE += iptable_raw.raw_before_defrag=1 ip6table_raw.raw_before_defrag=1
