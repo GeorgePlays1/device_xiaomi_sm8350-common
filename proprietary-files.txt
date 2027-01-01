@@ -1,5 +1,4 @@
 # Audio / Bluetooth (SM8350 / Lahaina)
-vendor/lib64/hw/audio.primary.lahaina.so
 vendor/lib64/hw/vendor.qti.hardware.bluetooth_audio@2.1-impl.so
 # Graphics / Display (Adreno / QTI)
 vendor/lib64/hw/vulkan.adreno.so
@@ -8,8 +7,6 @@ vendor/lib64/hw/vendor.qti.hardware.qseecom@1.0-impl.so
 vendor/lib64/hw/vendor.qti.hardware.qteeconnector@1.0-impl.so
 vendor/lib64/hw/vendor.qti.hardware.capabilityconfigstore@1.0-impl.so
 # Display / Composer (SM8350 / QTI)
-vendor/bin/init.qti.display_boot.sh
-vendor/etc/init/init.qti.display_boot.rc
 # Core QTI / AOSP services & VINTF
 vendor/bin/hw/android.hardware.bluetooth@1.0-service-qti
 vendor/bin/hw/android.hardware.gatekeeper@1.0-service-qti
