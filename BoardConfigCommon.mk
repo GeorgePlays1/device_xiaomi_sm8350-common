@@ -137,3 +137,4 @@ AUDIO_FEATURE_ENABLED_SSR := true
 AUDIO_FEATURE_ENABLED_SVA_MULTI_STAGE := true
 BOARD_USES_ALSA_AUDIO := true
 DEVICE_FRAMEWORK_COMPATIBILITY_MATRIX_FILE += device/xiaomi/sm8350-common/vintf/compatibility_matrix.xml
+TARGET_FS_CONFIG_GEN += device/xiaomi/sm8350-common/config.fs
