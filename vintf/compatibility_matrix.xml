@@ -1,2 +1,81 @@
 <compatibility-matrix version="1.0" type="framework">
+    <hal format="aidl" optional="true">
+        <name>android.hardware.vibrator</name>
+        <version>1</version>
+        <interface><name>IVibrator</name><instance>vibratorfeature</instance></interface>
+    </hal>
+    <hal format="hidl" optional="true">
+        <name>com.fingerprints.extension</name>
+        <version>3.0</version>
+        <interface><name>IFingerprintNavigation</name><instance>default</instance></interface>
+        <interface><name>IFingerprintSensorTest</name><instance>default</instance></interface>
+    </hal>
+    <hal format="hidl" optional="true">
+        <name>vendor.display.color</name>
+        <version>1.5</version>
+        <interface><name>IDisplayColor</name><instance>default</instance></interface>
+    </hal>
+    <hal format="hidl" optional="true">
+        <name>vendor.display.config</name>
+        <version>2.0</version>
+        <interface><name>IDisplayConfig</name><instance>default</instance></interface>
+    </hal>
+    <hal format="hidl" optional="true">
+        <name>vendor.display.postproc</name>
+        <version>1.0</version>
+        <interface><name>IDisplayPostproc</name><instance>default</instance></interface>
+    </hal>
+    <hal format="hidl" optional="true">
+        <name>vendor.qti.hardware.display.allocator</name>
+        <version>3.0</version>
+        <version>4.0</version>
+        <interface><name>IQtiAllocator</name><instance>default</instance></interface>
+    </hal>
+    <hal format="hidl" optional="true">
+        <name>vendor.qti.hardware.display.composer</name>
+        <version>3.0</version>
+        <interface><name>IQtiComposer</name><instance>default</instance></interface>
+    </hal>
+    <hal format="hidl" optional="true">
+        <name>vendor.qti.hardware.display.mapper</name>
+        <version>3.0</version>
+        <version>4.0</version>
+        <interface><name>IQtiMapper</name><instance>default</instance></interface>
+    </hal>
+    <hal format="hidl" optional="true">
+        <name>vendor.xiaomi.hardware.citsensorservice</name>
+        <version>1.1</version>
+        <interface><name>ICitSensorService</name><instance>default</instance></interface>
+    </hal>
+    <hal format="hidl" optional="true">
+        <name>vendor.xiaomi.hardware.dtool</name>
+        <version>1.0</version>
+        <interface><name>IDtool</name><instance>default</instance></interface>
+    </hal>
+    <hal format="hidl" optional="true">
+        <name>vendor.xiaomi.hardware.fingerprintextension</name>
+        <version>1.0</version>
+        <interface><name>IXiaomiFingerprint</name><instance>default</instance></interface>
+    </hal>
+    <hal format="hidl" optional="true">
+        <name>vendor.xiaomi.hardware.fx.tunnel</name>
+        <version>1.0</version>
+        <interface><name>IMiFxTunnel</name><instance>default</instance></interface>
+    </hal>
+    <hal format="hidl" optional="true">
+        <name>vendor.xiaomi.hardware.micharge</name>
+        <version>1.0</version>
+        <interface><name>IMiCharge</name><instance>default</instance></interface>
+    </hal>
+    <hal format="hidl" optional="true">
+        <name>vendor.xiaomi.hardware.misys</name>
+        <version>3.0</version>
+        <version>4.0</version>
+        <interface><name>IMiSys</name><instance>default</instance></interface>
+    </hal>
+    <hal format="hidl" optional="true">
+        <name>vendor.xiaomi.hw.touchfeature</name>
+        <version>1.0</version>
+        <interface><name>ITouchFeature</name><instance>default</instance></interface>
+    </hal>
 </compatibility-matrix>
