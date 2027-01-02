@@ -1,0 +1,15 @@
+type hal_touchfeature_xiaomi_default, domain;
+type hal_touchfeature_xiaomi_default_exec, exec_type, vendor_file_type, file_type;
+init_daemon_domain(hal_touchfeature_xiaomi_default)
+
+init_daemon_domain(qti_display_boot)
+
+type touchreport, domain;
+type touchreport_exec, exec_type, vendor_file_type, file_type;
+init_daemon_domain(touchreport)
+
+type vendor_hal_sensorcommunicate_default, domain;
+type vendor_hal_sensorcommunicate_default_exec, exec_type, vendor_file_type, file_type;
+init_daemon_domain(vendor_hal_sensorcommunicate_default)
+
+init_daemon_domain(vendor_qti_init_shell)
